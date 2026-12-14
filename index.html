@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Recommendation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h2 class="logo">TravelGo</h2>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Explore The World With Us</h1>
+
+            <p>
+                Discover beautiful beaches, historical temples
+                and amazing countries around the world.
+                Find your next travel destination with us.
+            </p>
+
+            <a href="#recommendations" class="btn">
+                Explore Now
+            </a>
+        </div>
+    </header>
+
+    <!-- Search Section -->
+    <section class="search-section" id="recommendations">
+
+        <h2>Find Your Destination</h2>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search beaches, temples or countries..."
+            >
+
+            <button onclick="searchDestination()">
+                Search
+            </button>
+
+            <button onclick="clearSearch()" class="clear-btn">
+                Clear
+            </button>
+        </div>
+
+        <p id="message"></p>
+
+        <div id="results" class="results"></div>
+
+    </section>
+
+    <!-- Default Recommendations -->
+    <section class="recommendations">
+
+        <h2>Popular Destinations</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+                     alt="Beautiful Beach">
+                <h3>Beautiful Beaches</h3>
+                <p>Explore beautiful beaches around the world.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1606293926075-69a00dbfde81"
+                     alt="Historical Temple">
+                <h3>Historical Temples</h3>
+                <p>Discover amazing historical architecture.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e"
+                     alt="Japan">
+                <h3>Explore Countries</h3>
+                <p>Discover new cultures and destinations.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 TravelGo. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
